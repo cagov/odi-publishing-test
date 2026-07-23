@@ -27,13 +27,13 @@
   },
   "homepage": "https://github.com/cagov/odi-publishing-test#readme",
   "dependencies": {
-    "@playwright/test": "^1.15.2",
+    "@playwright/test": "^1.61.1",
     "dotenv": "^10.0.0",
     "node-fetch": "^3.1.0"
   },
   "devDependencies": {
-    "@open-wc/eslint-config": "^4.3.0",
-    "eslint": "^7.32.0",
+    "@open-wc/eslint-config": "^13.1.0",
+    "eslint": "^10.7.0",
     "prettier": "^2.4.1",
     "prettier-eslint": "^8.2.2"
   }
